@@ -1,0 +1,6 @@
+{
+  "name": "Merry Christmas Guys",
+  "description": "A little corner of the internet for the people who made my year.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
